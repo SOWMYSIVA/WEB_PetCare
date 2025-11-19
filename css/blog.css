@@ -1,0 +1,250 @@
+@font-face {
+    font-family: "FredokaOne-Regular";
+    src: url("../fonts/FredokaOne-Regular.ttf");
+}
+
+:root {
+    --font-s: 1rem;
+    --font-m: 2rem;
+    --font-l: 3rem;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.blogs {
+    width: 80%;
+    margin-left: 18%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    background-color: #ffffff;
+
+}
+
+.each_post {
+    box-shadow: 30px solid #3a3838;
+    margin-bottom: 50px;
+}
+
+.post_img {
+    position: relative;
+}
+
+.post_img>img {
+    z-index: -1;
+}
+
+.posted_date {
+    background-color: #ff3e7e;
+    color: #ffffff;
+    width: 85px;
+    height: 80px;
+    position: absolute;
+    bottom: -20px;
+    left: 50px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 15px;
+
+}
+
+.post_date {
+    font-size: 1.8rem;
+    font-weight: 800;
+    font-family: "FredokaOne-Regular";
+}
+
+.post_month {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.post_content {
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+.post_title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-family: "FredokaOne-Regular";
+}
+
+.post_para {
+    padding: 10px 0px;
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgb(2, 60, 89);
+    line-height: 30px;
+    word-spacing: 1px;
+    font-family: "Open Sans", sans-serif;
+}
+
+.post_details {
+    display: flex;
+    float: float;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.post_seperator {
+    margin-top: 0px;
+    border-left: 0.5px solid #333333;
+    /* border: */
+    width: 0px;
+    height: 15px;
+}
+
+.comment_area_img {
+    /* margin-top:10px; */
+    height: 18px;
+    width: 18px;
+}
+
+.post_type,
+.comments {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-right: 10px;
+    font-weight: 400;
+    color: #878585;
+    display: flex;
+    float: left;
+
+
+}
+
+.comments {
+
+    margin-left: 10px;
+}
+
+.post_details_text {
+    margin-left: 6px;
+}
+
+.blog_2 {}
+
+.search_area {
+    /* margin: 20px; */
+    background-color: #fbf9ff;
+    width:400px;
+}
+
+.search_text {
+    
+    padding:50px;
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.search_text_input {
+    height: 50px;
+    width: 300px;
+    color: #878585;
+    border: none;
+}
+
+.btn_blog_search {
+    position: relative;
+}
+
+.btn_search {
+    height: 51px;
+    width: 70px;
+    position: absolute;
+    left: -70px;
+    color: white;
+    background-color: #ff3e7e;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+
+}
+
+.blog_category {
+    margin-top: 100px;
+    background-color: #fbf9ff;
+    width:400px;
+}
+
+.blog_title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-family: "FredokaOne-Regular";
+}
+
+.blog_category_list {
+    list-style: none;
+    font-size: 1rem;
+    font-weight: 400;
+     padding:50px;
+    font-family: "Open Sans", sans-serif;
+    position: relative;
+}
+
+.blog_category_list li {
+    margin: 30px 0px;
+    color: rgb(2, 60, 89);
+
+}
+
+.blog_category_list li::before {
+    position: absolute;
+    content: '';
+    height: 1px;
+    width: 100%;
+
+}
+
+
+.recentPosts {
+    margin-top:100px;
+     background-color: #fbf9ff;
+     width:400px;
+}
+.recentPosts>h5{
+    padding:50px;
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-family: "FredokaOne-Regular";
+}
+.each_recentPost{
+    padding:50px;
+    display:flex;
+    flex-direction: left;
+    justify-content: space-between;
+}
+.img_recentPost>img{
+    height:80px;
+    width:80px;
+}
+.details_recentPost{
+    text-align: center;
+    padding-top:20px;
+    margin-left:10x;
+}
+.details_recentPost h6{ 
+    font-size: 1.2rem;
+    font-weight: 600;
+    font-family: "FredokaOne-Regular";
+}
+.details_recentPost{
+    
+}
+
+@media all and (max-width:440px) {}
+
+@media all and (max-width:1280px) {
+    .blogs {
+        margin-left: 5%;
+    }
+}

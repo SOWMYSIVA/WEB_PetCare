@@ -1,0 +1,246 @@
+@font-face {
+    font-family: "FredokaOne-Regular";
+    src: url("../fonts/FredokaOne-Regular.ttf");
+}
+
+:root {
+    --font-s: 1rem;
+    --font-m: 2rem;
+    --font-l: 3rem;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.owner_profile {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+    background-color: #f0f9ff;
+
+}
+
+.owner_img>img {
+    height: 150px;
+    width: 150px;
+}
+
+.owner_desc {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 50px;
+    margin-top: 50px;
+}
+
+.desc_para {
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: rgb(2, 60, 89);
+    font-family: "FredokaOne-Regular";
+    padding-bottom: 20px;
+
+}
+
+.arrow_next {
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.owner_name {
+    margin-top: 80px;
+
+}
+
+.owner_name h6 {
+    margin-top: 50px;
+    font-size: 1.5rem;
+    font-weight: 600;
+
+    color: #0094df;
+}
+
+.owner_name p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #5e6d84;
+}
+
+.donation {
+    margin-top: 100px;
+    background-color: #0094df;
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.donation_title {
+    color: white;
+    font-family: "FredokaOne-Regular";
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.donation_desc {
+    margin-top: 30px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 350;
+    letter-spacing: 0.5px;
+    line-height: 70px;
+}
+
+.donation_btns {
+    margin-top: 50px;
+    display: flex;
+    float: left;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn_Learn {
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    margin-right: 25px;
+    padding: 20px 40px 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+
+}
+
+.btn_Learn:hover {
+    background-color: white;
+    color: rgb(255, 61, 126);
+}
+
+.btn_donation {
+    color: white;
+    background-color: rgb(255, 61, 126);
+    border-radius: 50px;
+    border: none;
+    padding: 20px 40px 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+
+}
+
+.btn_donation:hover {
+    background-color: rgb(216, 55, 109);
+    animation-name: backgroundchange;
+    animation-duration: 5s;
+}
+
+@keyframe backgroundchange {
+    0% {
+        background-position: top;
+    }
+
+    100% {
+        background-position: bottom
+    }
+}
+
+
+@media all and (max-width:440px) {
+    .owner_img>img {
+        height: 300px;
+        width: 300px;
+    }
+
+    .arrow_next {
+        display: none !important;
+    }
+
+    .desc_para {
+        font-size: 2.6rem;
+        font-weight: 400;
+        letter-spacing: 1px;
+
+        padding: 40px 20px;
+
+    }
+
+    .owner_name {
+        margin-top: 200px;
+
+    }
+
+    .owner_name h6 {
+        margin-top: 100px;
+        font-size: 4rem;
+        font-weight: 600;
+
+        color: #0094df;
+    }
+
+    .owner_name p {
+        margin-top: 20px;
+        font-size: 2.1rem;
+        font-weight: 500;
+        color: #5e6d84;
+    }
+
+    .donation {
+        padding: 50px;
+    }
+
+    .donation_title {
+        color: white;
+        font-family: "FredokaOne-Regular";
+        font-size: 4rem;
+        font-weight: 500;
+    }
+
+    .donation_desc {
+        margin-top: 50px;
+        color: white;
+        font-size: 2.5rem;
+        font-weight: 350;
+        word-spacing: 0px;
+        text-align: justify;
+
+    }
+
+    .donation_btns {
+        margin-top: 80px;
+        display: flex;
+        flex-direction: column;
+
+
+    }
+
+    .btn_Learn {
+        padding: 50px 20px !important;
+        font-size: 2.7rem;
+        font-weight: 400;
+        border-radius: 80px;
+        margin-left: 200px;
+        width: 500px;
+
+
+    }
+
+    .btn_donation {
+        margin-top: 30px;
+        padding: 50px 20px;
+        font-size: 2.7rem;
+        font-weight: 400;
+        border-radius: 80px;
+        margin-left: 150px;
+        width: 600px;
+    }
+
+}
+
+@media all and (max-width:1280px) {}

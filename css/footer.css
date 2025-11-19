@@ -1,0 +1,283 @@
+@font-face {
+    font-family: "FredokaOne-Regular";
+    src: url("../fonts/FredokaOne-Regular.ttf");
+}
+
+:root {
+    --font-s: 1rem;
+    --font-m: 2rem;
+    --font-l: 3rem;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer {
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: #eef9ff;
+}
+
+.details {
+    width: 350px;
+}
+
+.footer_desc {
+    margin-top: 30px;
+    color: #23325a;
+    line-height: 30px;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.social_footer ul {
+    list-style: none;
+    margin: 20px 0px;
+    padding: 0px;
+    overflow: hidden;
+    display: flex;
+
+}
+
+.social_footer li a {
+    display: block;
+    padding: 5px 5px;
+    margin-right: 20px;
+}
+
+.social_icons_footer {
+    height: 23px;
+    width: 23px;
+
+}
+
+
+.social_icons_footer:hover {
+    animation-name: spin;
+    animation-duration: 0.5s;
+
+}
+
+@keyframes spin {
+    from {
+        transform: rotateY(180deg);
+        color: rgb(255, 61, 126);
+    }
+
+    to {
+        transform: rotateY(0deg);
+         color:rgb(255, 61, 126);
+    }
+}
+
+.footer_h6 {
+    color: rgb(2, 60, 89);
+    font-family: "FredokaOne-Regular";
+    font-size: 1.5rem;
+    font-weight: 300;
+
+}
+
+.navigation ul {
+    list-style: none;
+}
+
+.navigation ul li {
+    padding-top: 20px;
+
+}
+
+.footer_list {
+    color: #23325a;
+
+    font-size: 1rem;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.navigation ul li a:hover {
+    text-decoration: underline;
+}
+
+.services ul {
+
+    list-style: none;
+}
+
+.footer_h6 {
+    color: rgb(2, 60, 89);
+    font-family: "FredokaOne-Regular";
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+.services ul li {
+    padding-top: 20px;
+}
+
+.footer_list {
+    color: #23325a;
+
+    /* padding:10px 0px; */
+    font-size: 1rem;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.services ul li a:hover {
+    text-decoration: underline;
+}
+
+.subscribe {
+    width: 400px;
+}
+
+.subscribe h6 {
+    color: #23325a;
+
+    font-family: "FredokaOne-Regular";
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+.subscribe p {
+    margin-top: 30px;
+    color: #23325a;
+    line-height: 30px;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.email {
+    margin-top: 30px;
+    width: 280px;
+    background-color: #eef9ff;
+    border: 1px solid #23325a;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: #23325a;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    background-image: url('../images/arrow-right.svg');
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: 270px;
+    outline: none;
+    border: 1px solid #23325a;
+}
+
+@media all and (max-width:440px) {
+    .footer {
+        margin-left: 50px;
+        margin-right: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .details {
+        width: 900px;
+        margin-top: 100px;
+    }
+
+    .img_logo_footer {
+        height: 150px;
+        width: 500px;
+    }
+
+    .footer_desc {
+        margin-top: 50px;
+        color: #23325a;
+        line-height: 80px;
+        font-size: 2.5rem;
+        letter-spacing: 1px;
+    }
+
+    .social_footer ul {
+        list-style: none;
+        margin: 50px 0px;
+        padding: 0px;
+        overflow: hidden;
+        display: flex;
+
+    }
+
+    .social_footer li a {
+        display: block;
+        padding: 10px 5px;
+        margin-right: 20px;
+    }
+
+    .social_icons_footer {
+        height: 60px;
+        width: 60px;
+
+    }
+
+    .navigation ul li {
+        padding-top: 40px;
+
+    }
+
+    .services ul li {
+        padding-top: 40px;
+    }
+
+
+    .footer_h6 {
+        padding-top: 70px;
+        font-size: 3rem;
+        font-weight: 300;
+    }
+
+    .footer_list {
+
+        font-size: 2.5rem;
+        font-weight: 400;
+
+    }
+
+    .subscribe {
+        width: 900px;
+    }
+
+    .subscribe h6 {
+        margin-top: 70px;
+        font-size: 3rem;
+        font-weight: 300;
+    }
+
+    .subscribe p {
+        margin-top: 50px;
+        color: #23325a;
+        line-height: 80px;
+        font-size: 2.5rem;
+        letter-spacing: 1px;
+    }
+
+    .email {
+        margin-top: 50px;
+        margin-bottom: 100px;
+        width: 850px;
+        background-color: #eef9ff;
+        border: 1px solid #23325a;
+        border-radius: 60px;
+        padding: 30px 20px;
+        color: #23325a;
+        font-size: 3rem;
+        letter-spacing: 1px;
+        background-image: url('../images/arrow-right.svg');
+        background-size: 60px;
+        background-repeat: no-repeat;
+        background-position: 800px;
+        outline: none;
+        border: 1px solid #23325a;
+    }
+
+}
